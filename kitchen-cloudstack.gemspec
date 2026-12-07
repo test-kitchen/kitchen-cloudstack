@@ -24,6 +24,6 @@ Gem::Specification.new do |spec|
     "rubygems_mfa_required" => "true",
   }
 
-  spec.add_dependency "test-kitchen", ">= 3.0", "< 5"
+  spec.add_dependency "test-kitchen", ">= 3.0", "< 6"
   spec.add_dependency "fog-cloudstack", "~> 0.1.0"
 end
