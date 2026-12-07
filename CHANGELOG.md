@@ -1,5 +1,12 @@
 # kitchen-cloudstack Changelog
 
+## [1.1.1](https://github.com/test-kitchen/kitchen-cloudstack/compare/v1.1.0...v1.1.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([fc82a56](https://github.com/test-kitchen/kitchen-cloudstack/commit/fc82a567dddc319cbb078071fb0ca8f4c1c118c3))
+
 ## [1.1.0](https://github.com/test-kitchen/kitchen-cloudstack/compare/v1.0.0...v1.1.0) (2026-08-24)
 
 
